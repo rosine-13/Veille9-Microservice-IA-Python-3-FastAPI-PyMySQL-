@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microservice IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚀 Microservice IA</h1>
+    <p>Python 3 + FastAPI + PyMySQL</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#intro">Introduction</a></li>
+        <li><a href="#ia">Rôle IA</a></li>
+        <li><a href="#tech">Technologies</a></li>
+        <li><a href="#archi">Architecture</a></li>
+        <li><a href="#fonction">Fonctionnement</a></li>
+        <li><a href="#code">Code</a></li>
+        <li><a href="#bdd">Base de données</a></li>
+        <li><a href="#cas">Cas d’utilisation</a></li>
+        <li><a href="#limites">Limites</a></li>
+    </ul>
+</nav>
+
+<section id="intro">
+    <h2>1. Introduction</h2>
+    <p>
+        Un microservice IA est une application indépendante conçue pour effectuer une tâche spécifique
+        en utilisant l’intelligence artificielle. Contrairement aux applications monolithiques,
+        les microservices sont modulaires, évolutifs et faciles à maintenir.
+    </p>
+    <p>
+        Ils sont largement utilisés dans les systèmes modernes pour créer des applications rapides,
+        performantes et intelligentes.
+    </p>
+</section>
+
+<section id="ia">
+    <h2>2. Rôle de l’Intelligence Artificielle</h2>
+    <p>
+        L’intelligence artificielle permet au microservice d’analyser des données et de prendre des décisions automatiques.
+    </p>
+    <ul>
+        <li>Analyse des données</li>
+        <li>Prédictions (machine learning)</li>
+        <li>Automatisation des décisions</li>
+        <li>Apprentissage à partir des données</li>
+    </ul>
+</section>
+
+<section id="tech">
+    <h2>3. Technologies utilisées</h2>
+
+    <h3>🐍 Python 3</h3>
+    <p>
+        Python est un langage de programmation puissant et simple. Il permet de développer
+        la logique du microservice et d’intégrer des modèles d’intelligence artificielle.
+    </p>
+
+    <h3>⚡ FastAPI</h3>
+    <p>
+        FastAPI est un framework moderne qui permet de créer des API rapides.
+        Il facilite la communication entre l’utilisateur et le système.
+    </p>
+
+    <h3>🗄️ PyMySQL</h3>
+    <p>
+        PyMySQL permet de connecter Python à une base de données MySQL.
+        Il sert à stocker, récupérer et gérer les données.
+    </p>
+</section>
+
+<section id="archi">
+    <h2>4. Architecture du système</h2>
+    <p>Le système fonctionne selon une architecture en plusieurs couches :</p>
+    <pre>
+Utilisateur → API FastAPI → Modèle IA → Base de données MySQL
+    </pre>
+</section>
+
+<section id="fonction">
+    <h2>5. Fonctionnement</h2>
+    <ol>
+        <li>L’utilisateur envoie une requête</li>
+        <li>FastAPI reçoit la requête</li>
+        <li>Python traite les données</li>
+        <li>Le modèle IA fait une prédiction</li>
+        <li>Les résultats sont enregistrés dans la base</li>
+        <li>Une réponse est envoyée à l’utilisateur</li>
+    </ol>
+</section>
+
+<section id="code">
+    <h2>6. Exemple de code</h2>
+    <pre>
+@app.post("/predict")
+def predict(valeur: int):
+    prediction = model.predict([[valeur]])
+    return {"prediction": int(prediction[0])}
+    </pre>
+    <p>
+        Ce code montre comment une API reçoit une donnée, effectue un traitement
+        et renvoie une réponse.
+    </p>
+</section>
+
+<section id="bdd">
+    <h2>7. Base de données</h2>
+    <pre>
+CREATE TABLE predictions (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    valeur INT,
+    resultat INT,
+    date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+    </pre>
+    <p>
+        La base de données permet de conserver l’historique des prédictions.
+    </p>
+</section>
+
+<section id="cas">
+    <h2>8. Cas d’utilisation</h2>
+    <ul>
+        <li>E-commerce : recommandation de produits</li>
+        <li>Banque : détection de fraude</li>
+        <li>Santé : prédiction de maladies</li>
+        <li>Marketing : analyse du comportement client</li>
+    </ul>
+</section>
+
+<section id="limites">
+    <h2>9. Limites</h2>
+    <ul>
+        <li>Qualité des données importante</li>
+        <li>Risques de sécurité</li>
+        <li>Maintenance du modèle IA</li>
+        <li>Performance avec beaucoup d’utilisateurs</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2026 - Microservice IA | Projet académique</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
